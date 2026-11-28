@@ -1,0 +1,7 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Bars</title><style>body{background:#fff;font:14px sans-serif}</style></head><body><h3 id="h">D3</h3><svg width="320" height="200"></svg>
+<script type="module">
+import * as d3 from 'd3';
+const data = [4,8,15,16,23,42]; const x = d3.scaleLinear().domain([0,42]).range([0,300]);
+d3.select('svg').selectAll('rect').data(data).join('rect').attr('y',(d,i)=>i*30).attr('height',25).attr('width',x).attr('fill','olive');
+document.getElementById('h').textContent = 'D3 ' + d3.version;
+</script></body></html>
